@@ -29,5 +29,31 @@ Poniżej przedstawiono kroki niezbędne do uruchomienia bota
 
 4.4 W sekcji **"Permissions"** wybierz `Attach Files`, `Send Messages`, `Send Messages in Threads` i `Use Slash Commands`
 
+4.5 Skopiuj link do zaproszenia bota w sekcji **"Install Link"**
+
+### 5. Plik .env
+Należy utworzyć plik ze zmiennymi środowiskowymi `.env`, który zawiera następujące zmienne:
+
+
+```
+DC_TOKEN= #Token Bota
+DISCORD_CLIENT_ID= #Client ID
+DISCORD_CLIENT_SECRET= #Client Secret
+DISCORD_LOGIN_URL= #URL do autoryzacji wygenerowany w punkcie 3.5
+DISCORD_INVITE= #URL do zaproszenia bota skopiowany w punkcie 4.5
+REDIRECT_URL= #URL do autoryzacji podany w punkcie 3.3
+```
+
+## Konfiguracja bazy MongoDB
+
+## Konfiguracja Bazy Redis
+
+## Przygotowanie środowiska
+Bota można uruchomić bezpośrednio w systemie lub za pomocą dockera.
+### 1. Przygotowanie bota bezpośrednio na urządzeniu.
+1.1 Bot wymaga do działania pythona w wersji >= 3.10, zalecane jest korzystanie z wersji 3.12, upewnij się że masz zainstalowaną obsługiwaną wersję.
+1.2 sklonuj repozytorium projektu
+
+
 
 
