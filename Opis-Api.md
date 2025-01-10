@@ -73,7 +73,7 @@ Metoda:
 GET
 
 Opis:
-Endpoint wyświetla listę serwerów Discord, do których użytkownik ma dostęp. Serwery, do których bot ma dostęp, są wyświetlane z linkiem do konfiguracji. Serwery, do których bot nie ma dostępu, mają link do zaproszenia.
+Endpoint wyświetla listę serwerów Discord, do których użytkownik ma dostęp. Serwery, do których bot ma dostęp, są wyświetlane z linkiem do konfiguracji. Serwery, do których bot nie ma dostępu, mają link do zaproszenia. Wymaga zalogowanego użytkownika.
 
 Parametry:
 Brak
