@@ -125,3 +125,180 @@ Kod odpowiedzi:
 * 200 OK: Pomyślnie zapisano ustawienia serwera.
 * 401 Unauthorized: Brak uprawnień do serwera.
 * 400 Bad Request: Nieprawidłowe dane wejściowe.
+
+## 8. Endpoint: /new-quiz
+Metoda:
+GET
+
+Opis:
+Endpoint wyświetla formularz do tworzenia nowego quizu. Użytkownik, który nie jest zalogowany, zostaje przekierowany na stronę logowania.
+
+Parametry:
+Brak
+
+Zwracane dane:
+* Strona HTML (make_quiz.html).
+
+Kod odpowiedzi:
+* 200 OK: Strona do tworzenia quizu.
+
+## 9. Endpoint: /quiz/add
+Metoda:
+POST
+
+Opis:
+Endpoint umożliwia zapisanie nowego quizu lub zaktualizowanie istniejącego. Wymaga zalogowanego użytkownika. Jeśli przekazany jest quiz_id, edytowane są dane istniejącego quizu.
+
+Parametry:
+* title (string): Tytuł quizu (wymagany).
+* questions (string): Lista pytań w formacie JSON (wymagana).
+* files (List[UploadFile]): Pliki dołączane do pytań (opcjonalne).
+* quiz_id (string): ID istniejącego quizu do edycji (opcjonalne).
+* is_private (bool): Określa, czy quiz jest prywatny (domyślnie False).
+
+Zwracane dane:
+Brak.
+
+Kod odpowiedzi:
+* 200 OK: Pomyślnie zapisano quiz.
+* 400 Bad Request: Niepoprawne dane wejściowe.
+* 401 Unauthorized: Brak uprawnień.
+
+## 10. Endpoint: /quiz
+Metoda:
+GET
+
+Opis:
+Endpoint umożliwia wyświetlenie listy quizów. Może być wyświetlana lista wszystkich quizów, prywatnych lub tylko tych należących do zalogowanego użytkownika.
+
+Parametry:
+Brak
+
+Zwracana renderowana strona HTML (show_quizzes.html), zawierająca:
+* is_only_my_quiz (bool): Czy wyświetlać tylko moje quizy
+* is_user_logged (bool): Czy użytkownik jest zalogowany
+
+Kod odpowiedzi:
+* 200 OK: Pomyślnie załadowano quizy.
+
+## 11. Endpoint: /quiz/my
+Metoda:
+GET
+
+Opis:
+Endpoint wyświetla tylko quizy należące do zalogowanego użytkownika.
+
+Parametry:
+Brak
+
+Zwracana renderowana strona HTML (show_quizzes.html), zawierająca:
+* is_only_my_quiz (bool): Czy wyświetlać tylko moje quizy
+* is_user_logged (bool): Czy użytkownik jest zalogowany
+
+Kod odpowiedzi:
+* 200 OK: Pomyślnie załadowano quizy użytkownika.
+
+## 12. Endpoint: /quiz/all
+Metoda:
+GET
+
+Opis:
+Endpoint wyświetla listę wszystkich publicznych quizów. Użytkownicy niezalogowani zobaczą tylko publiczne quizy.
+
+Parametry:
+Brak
+
+Zwracana renderowana strona HTML (show_quizzes.html), zawierająca:
+* is_only_my_quiz (bool): Czy wyświetlać tylko moje quizy
+* is_user_logged (bool): Czy użytkownik jest zalogowany
+
+Kod odpowiedzi:
+* 200 OK: Pomyślnie załadowano quizy.
+
+## 13. Endpoint: /quiz/data
+Metoda:
+GET
+
+Opis:
+Endpoint pozwala na uzyskanie danych o quizach z filtrami, sortowaniem i paginacją.
+
+Parametry:
+* page (int): Numer strony (domyślnie 1).
+* sort (string): Kryterium sortowania (np. title_asc).
+* search (string): Wyszukiwanie po tytule quizu.
+* is_only_my_quiz (bool): Pokazuje tylko quizy użytkownika.
+* is_user_logged (bool): Określa, czy użytkownik jest zalogowany.
+
+Zwracane dane w formacie JSON:
+* quizzes: Potrzebne parametry quizów
+* page: Numer strony
+* total_pages: Liczba stron quizów
+
+Kod odpowiedzi:
+* 200 OK: Pomyślnie załadowane dane.
+
+## 14. Endpoint: /quiz/delete/{quiz_id}
+Metoda:
+DELETE
+
+Opis:
+Endpoint umożliwia usunięcie quizu. Tylko właściciel quizu może go usunąć.
+
+Parametry:
+* quiz_id (string): ID quizu do usunięcia.
+
+Zwracane dane:
+Brak.
+
+Kod odpowiedzi:
+* 204 No Content: Quiz został usunięty.
+
+## 15. Endpoint: /quiz/edit/{quiz_id}
+Metoda:
+GET
+
+Opis:
+Endpoint wyświetla formularz do edycji quizu.
+
+Parametry:
+* quiz_id (string): ID quizu do edycji.
+
+Zwracane dane:
+* Strona HTML (edit_quiz.html) z danymi do edycji.
+
+Kod odpowiedzi:
+* 200 OK: Pomyślnie załadowano formularz edycji.
+
+## 16. Endpoint: /quiz/image/{img_id}
+Metoda:
+GET
+
+Opis:
+Endpoint umożliwia pobranie obrazu przypisanego do pytania w quizie.
+
+Parametry:
+* img_id (string): ID obrazu.
+
+Zwracane dane:
+* Streaming odpowiedź z obrazem.
+
+Kod odpowiedzi:
+* 200 OK: Pomyślnie załadowano obraz.
+
+## 17. Endpoint: /quiz/view/{quiz_id}
+Metoda:
+GET
+
+Opis:
+Endpoint umożliwia wyświetlenie quizu. Może być wymagane zalogowanie, jeśli quiz jest prywatny.
+
+Parametry:
+* quiz_id (string): ID quizu do wyświetlenia.
+
+Zwracane dane:
+* Strona HTML z podglądem quizu.
+
+Kod odpowiedzi:
+* 200 OK: Pomyślnie załadowano quiz.
+* 401 Unauthorized: Brak uprawnień.
+* 404 Not Found: Quiz nie istnieje.
