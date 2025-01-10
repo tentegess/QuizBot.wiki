@@ -24,7 +24,7 @@ W tym miejscu znajdują się ustawienia bota pod konkretny serwer. Ustawić moż
 
 ![ustawienia_serwera](https://github.com/user-attachments/assets/775fd991-8ce5-4107-b3cc-ef2f33494166)
 
-### 5. Tworzenie quizu (/new-quiz)
+### 5. Tworzenie/Edycja quizu (/new-quiz)
 Na stronie znajduje sie formularz tworzenia quizu umozliwiający na dodanie:
 * Nazwy quizu (maksymalnie 200 znaków)
 * Treści pytania (maksymalnie 256 znaków)
@@ -33,7 +33,8 @@ Na stronie znajduje sie formularz tworzenia quizu umozliwiający na dodanie:
 * Prawidłowej odpowiedzi
 * Czasu na odpowiedź (z przedziału 5s-30s)
 * Czy quiz jest prywatny (prywatne quizy wyświetlają się tylko autorowi)
+Zdjęcie dodaje sie po naciśnięciu ikony obrazu znajdującego się po lewej stronie od treści pytania. Jeżeli zdjęcie zostało dodane pojawi się obok przycisk z ikoną lupy po jego najechaniu w tooltipie wyświetli się wybrane zdjęcie. Wybór można anulować poprzez naciśnięcie ikony lupy.
 
-![tworzenie_quizu](https://github.com/user-attachments/assets/1daa3a56-f464-4ea5-874c-839411ad61f6)
+![tworzenie_quizu](https://github.com/user-attachments/assets/b95abada-f2bd-4706-9f10-493f921146d7)
 
 
