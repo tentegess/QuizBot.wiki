@@ -13,4 +13,14 @@ Pasek nawigacji zalogowanego użytkownika zawiera pięć hiperłączy. Pierwszym
 ### 3. Strona serwerów (/guilds)
 Na stronie wyświetlane są profilowe wszystkich serwerów, na których aktualnie zalogowany użytkownik ma uprawnienia administratora lub właściciela. W przypadku braku profilowego, na stronie wyświetli się domyślne logo Discorda. Po najechaniu kursorem na profilowe serwera, ukazuje się jego nazwa. Kliknięcie na serwer, na którym nie ma jeszcze dodanego bota, przekieruje na stronę Discorda, umożliwiającą jego dodanie. W sytuacji, gdy bot już wcześniej został zaproszony, kliknięcie przekieruje do ustawień bota na konkretnym serwerze.
 
-![image](https://github.com/user-attachments/assets/ba185ade-8711-4794-a3b5-f4f743ac42c5)
+![serwery](https://github.com/user-attachments/assets/ba185ade-8711-4794-a3b5-f4f743ac42c5)
+
+### 3. Strona ustawień na konkretnym serwerze (/guilds/_id serwera_)
+W tym miejscu znajdują się ustawienia bota pod konkretny serwer. Ustawić można 
+* Czas wyświetlania okienka dołączania (w przedziale 5s-30s)
+* Czas wyświetlania odpowiedzi na pytanie (w przedziale 5s-30s)
+* Czas wyświetlania wyników po każdym pytaniu (w przedziale 5s-30s)
+* Czy wyświetlać wyniki po każdym pytaniu
+
+![ustawienia_serwera](https://github.com/user-attachments/assets/775fd991-8ce5-4107-b3cc-ef2f33494166)
+
