@@ -252,6 +252,8 @@ Brak.
 
 Kod odpowiedzi:
 * 204 No Content: Quiz został usunięty.
+* 401 Unauthorized: Brak uprawnień.
+* 404 Not Found: Quiz nie istnieje.
 
 ## 15. Endpoint: /quiz/edit/{quiz_id}
 Metoda:
