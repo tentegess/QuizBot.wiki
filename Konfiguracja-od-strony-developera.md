@@ -88,4 +88,80 @@ python bot.py
 python fastapi_bot.py
 ```
 
+### 2. Przygotowanie bota za pomocą dockera
+Korzystanie z dockera pozwala na skalowanie bota poprzez uruchomienie wielu instancji. Każda z uruchomionych instancji odpowiada za część shardów, co pozwala rozłożyć obciążenie.
 
+2.1 sklonuj repozytorium projektu za pomocą komendy
+
+`git clone https://github.com/tentegess/QuizBot.git`
+
+2.2 Do pliku .env dodaj zmienną **SECRET_KEY** wykorzystywany przez fast api.
+
+```
+SECRET_KEY= #Twój klucz
+```
+
+2.3 Będąc w folderze projektu zbuduj obraz bota za pomocą komendy `docker build -t nazwa-obrazu .`.
+
+2.4 Liczbę instancji bota należy zdefiniować w docker-compose, każdej instancji należy podać liczbę shardów, całkowitą liczbę instancji oraz index instancji. Liczba shardów i instancji jest wspólna, więc można je podać w pliku .env.
+
+Przykładowa konfiguracja dla 2 instancji bota i aplikacji webowej.
+
+```
+services:
+  web_app: #serwis aplikacji webowej
+    image: nazwa-obrazu
+    command: python fastapi_bot.py
+    env_file:
+      - .env
+    environment:
+      HOST: "0.0.0.0"
+    ports:
+      - "5000:5000"
+
+  bot_ins_1: #pierwsza instancja bota
+    image: nazwa-obrazu
+    env_file:
+      - .env
+    environment:
+      INSTANCE_INDEX: 0
+      TOTAL_INSTANCES: 2
+      TOTAL_SHARDS: 6
+
+  bot_ins_2: #druga instancja bota
+    image: nazwa-obrazu
+    env_file:
+      - .env
+    environment:
+      INSTANCE_INDEX: 1
+      TOTAL_INSTANCES: 2
+      TOTAL_SHARDS: 6
+
+
+networks:
+  botnet:
+    driver: bridge
+```
+
+2.5 Będąc w folderze z plikami docker-compose i .env są w jednym folderze, uruchom kontener z botem komendą `docker-compose up -d`
+
+## Lista zmiennych środowiskowych.
+```
+DC_TOKEN= #Token Bota
+DISCORD_CLIENT_ID= #Client ID
+DISCORD_CLIENT_SECRET= #Client Secret
+DISCORD_LOGIN_URL= #URL do autoryzacji użytkownika
+DISCORD_INVITE= #URL do zaproszenia bota
+REDIRECT_URL= #URL do przekierowania po autoryzacji
+SECRET_KEY= #Klucz fast-api
+DB_CONNECTION_STRING= #Url do połączenia z bazą MongoDB
+REDIS_CONNECTION= #Link do połączenia z bazą Redis
+
+#Opcjonalne Zmienne
+HOST= #adres na którym działa serwer aplikacji webowej, domyślnie "127.0.0.1"
+PORT= #port na którym działa serwer aplikacji webowej, domyślnie "5000"
+TOTAL_INSTANCES= #liczba instancji bota, domyślnie 1
+TOTAL_SHARDS= #liczba shardów bota, domyślnie 1
+INSTANCE_INDEX= #index instancji, domyślnie 0
+SCOPE= #zakres danych do autoryzacji, domyślnie 'identify%20email%20guilds'
+```
