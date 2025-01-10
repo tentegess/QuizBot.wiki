@@ -288,6 +288,7 @@ Zwracane dane:
 
 Kod odpowiedzi:
 * 200 OK: Pomyślnie załadowano obraz.
+* 404 Not Found: Zdjęcie nie istnieje.
 
 ## 17. Endpoint: /quiz/view/{quiz_id}
 Metoda:
