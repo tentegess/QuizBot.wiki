@@ -15,7 +15,7 @@ Na stronie wyświetlane są profilowe wszystkich serwerów, na których aktualni
 
 ![serwery](https://github.com/user-attachments/assets/ba185ade-8711-4794-a3b5-f4f743ac42c5)
 
-### 3. Strona ustawień na konkretnym serwerze (/guilds/_id serwera_)
+### 4. Strona ustawień na konkretnym serwerze (/guilds/_id serwera_)
 W tym miejscu znajdują się ustawienia bota pod konkretny serwer. Ustawić można 
 * Czas wyświetlania okienka dołączania (w przedziale 5s-30s)
 * Czas wyświetlania odpowiedzi na pytanie (w przedziale 5s-30s)
@@ -23,4 +23,17 @@ W tym miejscu znajdują się ustawienia bota pod konkretny serwer. Ustawić moż
 * Czy wyświetlać wyniki po każdym pytaniu
 
 ![ustawienia_serwera](https://github.com/user-attachments/assets/775fd991-8ce5-4107-b3cc-ef2f33494166)
+
+### 5. Tworzenie quizu (/new-quiz)
+Na stronie znajduje sie formularz tworzenia quizu umozliwiający na dodanie:
+* Nazwy quizu (maksymalnie 200 znaków)
+* Treści pytania (maksymalnie 256 znaków)
+* Zdjęcia do pytania (zdjęcia są opcjonalne)
+* Treści odpowiedzi (maksymalnie 60 znaków)
+* Prawidłowej odpowiedzi
+* Czasu na odpowiedź (z przedziału 5s-30s)
+* Czy quiz jest prywatny (prywatne quizy wyświetlają się tylko autorowi)
+
+![tworzenie_quizu](https://github.com/user-attachments/assets/1daa3a56-f464-4ea5-874c-839411ad61f6)
+
 
