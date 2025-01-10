@@ -38,7 +38,7 @@ Zdjęcie dodaje sie po naciśnięciu ikony obrazu znajdującego się po lewej st
 
 ![tworzenie_quizu](https://github.com/user-attachments/assets/b95abada-f2bd-4706-9f10-493f921146d7)
 
-### 5. Przeglądanie quizów
+### 6. Przeglądanie quizów
 W zależności od wybrania z pozycji paska nawigacyjnego _Moje quizy_ lub _Przeglądaj quizy_ wyświetlone zostaną wszystkie quizy, do których użytkownik ma dostęp lub wszystkie quizy, które zostały utworzone przez zalogowanego użytkownika. Na stronie jednocześnie może zostać wyświetlone maksymalnie dziewięć quizów, a każdy z nich zawiera informacje o tytule, autorze i ilości pytań. Na każdym z quizów znajduje sie przycisk do szczegółowego podglądu (ikona oka) oraz dodatkowo na każdym quizie utworzonym przez zalogowanego użytkownika występują kolejne dwa przyciski funkcyjne umozliwiające na:
 * Edycje quizu
 * Usunięcie quizu (musi zostać następnie potwierdzone)
@@ -57,7 +57,7 @@ Na samym dole wyświetlony jest numer strony z quizami z możliwością przewija
 
 ![przegladanie_quizow](https://github.com/user-attachments/assets/f1f71064-83fc-4b4e-928b-346c289618bc)
 
-### 6. Podgląd quizu
+### 7. Podgląd quizu
 W podglądzie konkretnego quizu widoczne są szczegółowe informacje takie jak:
 * Autor
 * Dostępność quizu (Publiczny/Prywatny)
