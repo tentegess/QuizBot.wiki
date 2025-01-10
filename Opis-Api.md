@@ -300,8 +300,11 @@ Endpoint umożliwia wyświetlenie quizu. Może być wymagane zalogowanie, jeśli
 Parametry:
 * quiz_id (string): ID quizu do wyświetlenia.
 
-Zwracane dane:
-* Strona HTML z podglądem quizu.
+Zwracana renderowana strona HTML (view_quiz.html):
+* quiz: Potrzebne parametry quizu
+* author (string): Nazwa autora quizu
+* game_count (int): Ilość rozegranych gier danego quizu
+* is_not_logged (opcjonalne) (bool): Czy użytkownik jest zalogowany
 
 Kod odpowiedzi:
 * 200 OK: Pomyślnie załadowano quiz.
