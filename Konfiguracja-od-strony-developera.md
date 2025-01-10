@@ -52,8 +52,19 @@ REDIRECT_URL= #URL do autoryzacji podany w punkcie 3.3
 Bota można uruchomić bezpośrednio w systemie lub za pomocą dockera.
 ### 1. Przygotowanie bota bezpośrednio na urządzeniu.
 1.1 Bot wymaga do działania pythona w wersji >= 3.10, zalecane jest korzystanie z wersji 3.12, upewnij się że masz zainstalowaną obsługiwaną wersję.
-1.2 sklonuj repozytorium projektu
 
+1.2 Opcjonalnie można utworzyć środowisko wirtualne dla projektu.
 
+'python -m venv ścieżka\do\środowiska'
+'ścieżka\do\środowiska\Scripts\activate'
 
+1.3 sklonuj repozytorium projektu za pomocą komendy
+
+`git clone https://github.com/tentegess/QuizBot.git`
+
+1.4 Do pliku
+
+1.5 Zainstaluj wymagane biblioteki z pliku `r.txt`
+
+`pip install -r r.txt`
 
