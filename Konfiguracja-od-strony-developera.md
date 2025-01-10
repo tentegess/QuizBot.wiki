@@ -62,7 +62,11 @@ Bota można uruchomić bezpośrednio w systemie lub za pomocą dockera.
 
 `git clone https://github.com/tentegess/QuizBot.git`
 
-1.4 Do pliku
+1.4 Do pliku .env dodaj zmienną **SECRET_KEY** wykorzystywany przez fast api.
+
+```
+SECRET_KEY= #Twój klucz
+```
 
 1.5 Zainstaluj wymagane biblioteki z pliku `r.txt`
 
