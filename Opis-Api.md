@@ -270,6 +270,8 @@ Zwracane dane:
 
 Kod odpowiedzi:
 * 200 OK: Pomyślnie załadowano formularz edycji.
+* 401 Unauthorized: Brak uprawnień.
+* 404 Not Found: Quiz nie istnieje.
 
 ## 16. Endpoint: /quiz/image/{img_id}
 Metoda:
