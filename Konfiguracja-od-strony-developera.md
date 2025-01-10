@@ -45,6 +45,13 @@ REDIRECT_URL= #URL do autoryzacji podany w punkcie 3.3
 ```
 
 ## Konfiguracja bazy MongoDB
+### 1. Utworzenie bazy danych.
+1.1 Przejdź do [MongoDB](https://account.mongodb.com/account/login), po zalogowaniu się utwórz bazę danych
+
+1.2 Z strony z poprzedniego punktu skopiuj łańcuch połączenia, a następnie w pliku .env dodaj zmienną **DB_CONNECTION_STRING** wykorzystywaną przez pymongo do połączenia z bazą w chmurze.
+```
+DB_CONNECTION_STRING= #Twój łańcuch połączenia
+```
 
 ## Konfiguracja Bazy Redis
 
