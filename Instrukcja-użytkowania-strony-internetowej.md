@@ -55,4 +55,17 @@ Na samym dole wyświetlony jest numer strony z quizami z możliwością przewija
 * Sortuj po autorze (A-Z)
 * Sortuj po autorze (Z-A)
 
-![podglad_quizow](https://github.com/user-attachments/assets/f1f71064-83fc-4b4e-928b-346c289618bc)
+![przegladanie_quizow](https://github.com/user-attachments/assets/f1f71064-83fc-4b4e-928b-346c289618bc)
+
+### 6. Podgląd quizu
+W podglądzie konkretnego quizu widoczne są szczegółowe informacje takie jak:
+* Autor
+* Dostępność quizu (Publiczny/Prywatny)
+* Kod dostępu do quizu (należy go wpisać w celu zaczęcia gry)
+* Ilość rozegranych gier
+* Data utworzenia
+* Data ostatniej modyfikacji
+* Tytuł quizu
+* Treści wszystkich pytań wraz z odpowiedziami i zdjęciami
+
+![podglad_quizu](https://github.com/user-attachments/assets/d8d68671-470b-44c2-b820-88ed973f850d)
