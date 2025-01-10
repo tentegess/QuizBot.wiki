@@ -54,6 +54,14 @@ DB_CONNECTION_STRING= #Twój łańcuch połączenia
 ```
 
 ## Konfiguracja Bazy Redis
+Baza redis służy do przechowywania danych rozgrywek pozwalających na przywrócenie sesji gry po restarcie serwera, dane wygasają po 5 minutach.
+### 1. Utworzenie bazy danych.
+1.1 Bazę można utworzyć np. przy użyciu [Redis Cloud](https://redis.io/cloud/)
+
+1.2 Po utworzeniu bazy skopiuj łańcuch połączenia do bazy i dodaj go jako zmienną **REDIS_CONNECTION** do pliku .env.
+```
+REDIS_CONNECTION= #Twój łańcuch połączenia
+```
 
 ## Przygotowanie środowiska
 Bota można uruchomić bezpośrednio w systemie lub za pomocą dockera.
