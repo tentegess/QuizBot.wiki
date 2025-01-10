@@ -72,3 +72,13 @@ SECRET_KEY= #Twój klucz
 
 `pip install -r r.txt`
 
+1.6 Upewnij się że plik .env znajduje się w folderze projektu.
+
+Będąc w folderze projektu procesy bota można uruchomić za pomocą komend
+
+```
+python bot.py
+python fastapi_bot.py
+```
+
+
