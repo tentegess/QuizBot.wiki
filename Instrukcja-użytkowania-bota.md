@@ -65,3 +65,50 @@ Bot po dodaniu może być używany na wszystkich kanałach tekstowych, do który
 - `/set_leaderboard_time` - Ustawienie czasu wyświetlania wyników dla serwera (zakres 5-30 sekund). Komenda dostępna tylko dla administratorów.
 
 - `/set_response_display` - Ustawienie wysyłania prywatnych wiadomości do użytkownika po udzieleniu odpowiedzi (True/False). Komenda dostępna tylko dla administratorów.
+
+### 4. Sesja rozgrywki
+Sesję gry można zacząć komendą `/startquiz` z kodem wybranego quizu. Po wykonaniu komendy na czacie zostanie wyświetlone okno, w którym użytkownicy mogą dołączyć do gry.
+
+![Zrzut ekranu 2025-01-11 184451](https://github.com/user-attachments/assets/d2c57531-a6d3-421f-8d33-f3c9ed5e6579)
+
+Po zakończeniu odliczania rozpocznie się rozgrywka, przy udzielaniu odpowiedzi liczy się pierwsza odpowiedź udzielona przez gracza, pytanie zakończy się przed czasem jeśli wszyscy gracze udzielą odpowiedzi.
+
+![Zrzut ekranu 2025-01-11 184502](https://github.com/user-attachments/assets/d10327f4-1752-43f5-a17a-df640a2c41f3)
+
+Jeśli reakcje na odpowiedzi użytkowników są włączone, po udzieleniu odpowiedzi gracz dostanie wiadomość prywatną informującą o poprawności odpowiedzi i aktualnym wyniku.
+
+![Zrzut ekranu 2025-01-11 184511](https://github.com/user-attachments/assets/da6a7513-d8f9-46a4-b1fc-1bf87d6d0e02)
+
+Za każde pytanie gracz bazowo może dostać do 1000 do 500 punktów. Najwięcej punktów dostaje pierwszy gracz, każda kolejna odpowiedź dostaje 100 pkt mniej, minimalna ilość punktów za poprawną odpowiedź to 500. Dodatkowo za każdą poprawną odpowiedź z rzędu graczowi dodawany jest mnożnik punktów o wartości 0.1, który się zeruje po udzieleniu niepopranej odpowiedzi.
+
+Po zakończeniu pytania wyświetlana jest poprawna odpowiedź i aktualne wyniki, następnie jest wyświetlane kolejne pytanie.
+
+![Zrzut ekranu 2025-01-11 184529](https://github.com/user-attachments/assets/0a439f3c-bab3-4fbc-b88f-ead60226b6f4)
+
+![Zrzut ekranu 2025-01-11 184514](https://github.com/user-attachments/assets/ea29bdbc-5f42-471d-8497-8a3783fc4b37)
+
+Bot pozwala na jednoczesne przeprowadzanie jednej rozgrywki na kanał, przy próbie rozpoczęcia drugiej sesji użytkownik dostanie odpowiedni komunikat.
+
+![image](https://github.com/user-attachments/assets/d97abf40-9365-413d-ad88-6fb3c1526dbb)
+
+Rozgrywka jest widoczna dla wszystkich użytkowników mających dostęp do kanału, jednak odpowiedzi mogą udzielać wyłącznie użytkownicy, którzy dołączyli do gry.
+
+![image](https://github.com/user-attachments/assets/baf510bc-c0d6-4b48-96e4-50d868ef9f80)
+
+Podczas rozpoczynania rozgrywki użytkownik może podać listę osób, które mogą dołączyć do gry.
+
+![image](https://github.com/user-attachments/assets/a6c06cee-e09e-4c73-9c29-cb8144dc5c89)
+
+Użytkownik, który rozpoczął rozgrywkę, oraz administratorzy mogą wyrzucić wybranego gracza z gry, a także pominąć pytanie i przedwcześnie zakończyć grę.
+
+![image](https://github.com/user-attachments/assets/5aba0924-68da-4ece-b0eb-43d45b2d3692)
+
+### 5. Wyszukiwarka quizów
+
+Quizy można wyszukiwać za pomocą komendy `/searchquiz`, po wykonaniu komendy zostanie wyświetlone okno z quizami pasującymi do wyszukiwania, jako dodatkowe parametry można podać liczbę quizów na stronę (domyślnie 5) i sposób sortowania. Okno wyszukiwarki zawiera najważniejsze informacje o quzie, takie jak nazwa, kod dostępu, liczba pytań i autora.
+
+![image](https://github.com/user-attachments/assets/b51b3e47-ce81-40bf-8c9c-9202df6087cf)
+
+
+
+
