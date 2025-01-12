@@ -8,7 +8,9 @@ Poniżej przedstawiono kroki niezbędne do uruchomienia bota
 ### 2. Ustawienia bota
 2.1 Przejdź do sekcji **Bot** i kliknij przycisk **"Reset Token"** w celu wygenerowania tokenu bota.
 
-2.2 Zapisz token. **Uwaga**, po wyjściu ze strony token nie będzie możliwy do podglądu.
+2.2 W **Privileged Gateway Intents** włącz uprawnienia `Presence Intent`, `Server Members Intent` i `Message Content Intent`.
+
+2.3 Zapisz token. **Uwaga**, po wyjściu ze strony token nie będzie możliwy do podglądu.
 ### 3. Konfiguracja OAuth2.
 3.1 Przejdź do sekcji **OAuth2**.
 
