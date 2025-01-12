@@ -109,6 +109,31 @@ Quizy można wyszukiwać za pomocą komendy `/searchquiz`, po wykonaniu komendy 
 
 ![image](https://github.com/user-attachments/assets/b51b3e47-ce81-40bf-8c9c-9202df6087cf)
 
+### 6. Tablica wyników
+
+Tablicę wyników można wyświetlić za pomocą komendy `/leaderboard`. Tablica zawiera ranking graczy na podstawie sumy ich punktów z gier rozegranych na serwerze. Jako dodatkowe parametry można podać liczbę wyświetlonych graczy, oraz wybrać uwzględniany zakres czasu (dzień/tydzień/miesiąc).
+
+![image](https://github.com/user-attachments/assets/2ffd7874-a999-4f33-9f6f-85efa622661f)
+
+### 7. Konfiguracja ustawień
+
+Aktualne ustawienia dla serwera można sprawdzić używając komendy `/check_settings`.
+
+![image](https://github.com/user-attachments/assets/32aab873-98df-47d5-8cb8-bb351c0df177)
+
+Każde z ustawień można zmienić za pomocą odpowiadającej ustawieniu komendy:
+* `/set_join_time` - zmiana domyślnego czasu na dołączenie do quizu.
+* `/set_answer_time` - zmiana domyślnego czasu wyświetlana odpowiedzi po pytaniu.
+* `/set_leaderboard_time` - zmiana domyślnego czasu wyświetlania wyników po pytaniu.
+* `/set_response_display` - wyświetlanie reakcji na odpowiedź użytkownika.
+
+Każda z komend zmieniających ustawienia jest dostępna wyłącznie dla administratorów serwera.
+
+![image](https://github.com/user-attachments/assets/7fc3c386-96e9-4dfc-8735-e47eddce3c3f)
+
+
+
+
 
 
 
